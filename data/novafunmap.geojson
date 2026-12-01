@@ -2309,6 +2309,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -77.3060643,
+          38.8463488
+        ]
+      },
+      "properties": {
+        "addr:city": "Fairfax",
+        "addr:state": "VA",
+        "addr:street": "Main Street",
+        "leisure": "amusement_arcade",
+        "name": "InteractX",
+        "website": "https://playinteractx.com/fairfax-va/",
+        "@id": "node/14434437047",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -77.3888534,
           39.0608013
         ]
