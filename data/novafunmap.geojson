@@ -1048,31 +1048,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -77.1754078,
-          38.774745
-        ]
-      },
-      "properties": {
-        "addr:city": "Springfield",
-        "addr:state": "VA",
-        "attraction": "carousel",
-        "check_date:currency:XBT": "2025-11-18",
-        "currency:XBT": "yes",
-        "name": "Heritage Amusements Carousel",
-        "operator": "Heritage Amusements",
-        "payment:lightning": "yes",
-        "payment:lightning:operator": "square",
-        "payment:onchain": "no",
-        "website": "https://www.springfieldtowncenter.com/store/carousel",
-        "@id": "node/13313722392",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -77.425843,
           39.0332549
         ]
@@ -1631,10 +1606,10 @@
       "properties": {
         "addr:city": "Dulles",
         "addr:state": "VA",
-        "attraction": "train",
-        "name": "Fun House Express",
-        "railway": "miniature",
-        "website": "https://www.shopdullestowncenter.com/store/fun-house-express",
+        "attraction": "amusement_ride",
+        "name": "Fun Bikes",
+        "tourism": "attraction",
+        "website": "https://www.shopdullestowncenter.com/store/funbikes",
         "@id": "node/13411984440",
         "@type": "node"
       }
@@ -2215,7 +2190,12 @@
         ]
       },
       "properties": {
+        "addr:city": "Springfield",
+        "addr:state": "VA",
         "attraction": "carousel",
+        "name": "Heritage Amusements Carousel",
+        "tourism": "attraction",
+        "website": "https://www.springfieldtowncenter.com/store/carousel",
         "@id": "node/13996288983",
         "@type": "node"
       }
