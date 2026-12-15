@@ -2071,26 +2071,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -77.4224675,
-          39.0313162
-        ]
-      },
-      "properties": {
-        "addr:city": "Dulles",
-        "addr:state": "VA",
-        "attraction": "amusement_ride",
-        "indoor": "yes",
-        "name": "Fun House LED Motorcycles",
-        "website": "https://www.shopdullestowncenter.com/store/fun-house-led-motorcycles",
-        "@id": "node/13571508362",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -77.2548187,
           38.6986068
         ]
