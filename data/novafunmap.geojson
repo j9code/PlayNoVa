@@ -2298,12 +2298,12 @@
         ]
       },
       "properties": {
-        "city": "Centerville",
+        "addr:city": "Centerville",
+        "addr:state": "VA",
         "craft_studio": "charms",
         "leisure": "craft_studio",
         "name": "DIY Playground Studio",
         "opening_hours": "Tu-Fr 12:00-20:00; Sa-Su 10:00-20:00 \"parties\"; Mo off",
-        "state": "VA",
         "website": "https://diyplaygroundstudio.com/",
         "@id": "node/14536128034",
         "@type": "node"
