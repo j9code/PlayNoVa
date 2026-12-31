@@ -29,6 +29,9 @@ map_to_area ->.region;
 (
   /* leisure-based categories */
   nwr["leisure"~"^(miniature_golf|amusement_arcade|trampoline_park|escape_game|bowling_alley|indoor_play|water_park|gaming_lounge)$"](area.region);
+  
+  /* craft studios */
+  nwr["leisure"="craft_studio"]["craft_studio"~"(^|;)(charms|slime)(;|$)"](area.region);
 
   /* attraction-based categories */
   nwr["attraction"~"^(train|carousel|animal_scooter|slide|amusement_ride)$"](area.region);
