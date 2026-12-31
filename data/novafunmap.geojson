@@ -2135,6 +2135,7 @@
         "payment:cash": "yes",
         "payment:mastercard": "yes",
         "payment:visa": "yes",
+        "state": "VA",
         "website": "https://juniorplayland.com/",
         "@id": "node/13764972614",
         "@type": "node"
@@ -2284,6 +2285,27 @@
         "name": "InteractX",
         "website": "https://playinteractx.com/fairfax-va/",
         "@id": "node/14434437047",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.433199,
+          38.8306719
+        ]
+      },
+      "properties": {
+        "city": "Centerville",
+        "craft_studio": "charms",
+        "leisure": "craft_studio",
+        "name": "DIY Playground Studio",
+        "opening_hours": "Tu-Fr 12:00-20:00; Sa-Su 10:00-20:00 \"parties\"; Mo off",
+        "state": "VA",
+        "website": "https://diyplaygroundstudio.com/",
+        "@id": "node/14536128034",
         "@type": "node"
       }
     },
