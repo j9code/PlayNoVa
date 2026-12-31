@@ -379,4 +379,5 @@ body {
 
 .leaflet-control-layers input {
   margin-top: 0;
+  accent-color: #5f7f6e;
 }
