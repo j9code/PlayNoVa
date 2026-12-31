@@ -2097,8 +2097,8 @@
       "properties": {
         "addr:city": "Arlington",
         "addr:state": "VA",
-        "indoor_play": "slime",
-        "leisure": "indoor_play",
+        "craft_studio": "slime",
+        "leisure": "craft_studio",
         "name": "Slime Co.",
         "website": "https://shopslimeco.com/",
         "@id": "node/13657289845",
@@ -2118,6 +2118,7 @@
         "addr:city": "Arlington",
         "addr:housenumber": "4238",
         "addr:postcode": "22203",
+        "addr:state": "VA",
         "addr:street": "Wilson Boulevard",
         "addr:unit": "1295",
         "check_date": "2026-04-26",
@@ -2135,7 +2136,6 @@
         "payment:cash": "yes",
         "payment:mastercard": "yes",
         "payment:visa": "yes",
-        "state": "VA",
         "website": "https://juniorplayland.com/",
         "@id": "node/13764972614",
         "@type": "node"
@@ -2306,6 +2306,26 @@
         "opening_hours": "Tu-Fr 12:00-20:00; Sa-Su 10:00-20:00 \"parties\"; Mo off",
         "website": "https://diyplaygroundstudio.com/",
         "@id": "node/14536128034",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.3583372,
+          38.8623215
+        ]
+      },
+      "properties": {
+        "addr:city": "Fairfax",
+        "addr:state": "VA",
+        "craft_studio": "slime",
+        "leisure": "craft_studio",
+        "name": "Slime Co.",
+        "website": "https://shopslimeco.com/pages/visit-us",
+        "@id": "node/14536238726",
         "@type": "node"
       }
     },
